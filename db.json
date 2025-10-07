@@ -1,0 +1,237 @@
+{
+  "seller": [
+    {
+      "id": "1",
+      "name": "sagar thapa",
+      "email": "sagar@seller.com",
+      "password": "abc@123"
+    },
+    {
+      "name": "seg",
+      "password": "segpass",
+      "email": "seg@test.com",
+      "id": "PdoOSDo"
+    },
+    {
+      "name": "",
+      "password": "",
+      "email": "",
+      "id": "lbjjaMw"
+    },
+    {
+      "name": "",
+      "password": "",
+      "email": "",
+      "id": "vELazV0"
+    },
+    {
+      "name": "harry",
+      "password": "harry@user.coom",
+      "email": "harrypass",
+      "id": "50oBMEa"
+    }
+  ],
+  "products": [
+    {
+      "name": "Supra ",
+      "price": "50",
+      "color": "White",
+      "category": "Car",
+      "description": "SUTUTUTU",
+      "image": "https://images.unsplash.com/photo-1603811478698-0b1d6256f79a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "id": 1
+    },
+    {
+      "name": "s25 Ultra",
+      "price": "49",
+      "color": "Black",
+      "category": "Mobile",
+      "description": "Nice",
+      "image": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "id": 2
+    },
+    {
+      "name": "iphone 14 pro max",
+      "price": "1000",
+      "color": "Black",
+      "category": "Mobile",
+      "description": "Good",
+      "image": "https://images.unsplash.com/photo-1594295432672-62cdab9cbfde?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "id": 3
+    },
+    {
+      "name": "Smart Watch",
+      "price": "50000",
+      "color": "white",
+      "category": "Mobile",
+      "description": "Good",
+      "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "id": 4
+    },
+    {
+      "name": "Royal Enfield Classic 350",
+      "price": "250",
+      "color": "Black",
+      "category": "Bike",
+      "description": "Awsome",
+      "image": "https://images.unsplash.com/photo-1725591783170-2cb5566dded3?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "id": 7
+    },
+    {
+      "name": "Iphone 14",
+      "price": "10",
+      "color": "blue",
+      "category": "Mobile",
+      "description": "fdsadas",
+      "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "id": 8
+    },
+    {
+      "name": "Nike ",
+      "price": "2000",
+      "color": "Red",
+      "category": "Shose",
+      "description": "Comfortable",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "id": 9
+    },
+    {
+      "name": "Makeup",
+      "price": "5000",
+      "color": "Black",
+      "category": "Beauty",
+      "description": "Good ",
+      "image": "https://plus.unsplash.com/premium_photo-1661726457110-c43a88d74567?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "id": 10
+    },
+    {
+      "name": "Harly D",
+      "price": "100",
+      "color": "orange",
+      "category": "Bike",
+      "description": "Cool",
+      "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "id": 11
+    },
+    {
+      "name": "Makeup",
+      "price": "5000",
+      "color": "Black",
+      "category": "Beauty",
+      "description": "Good ",
+      "image": "https://plus.unsplash.com/premium_photo-1661726457110-c43a88d74567?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "quantity": 1,
+      "userId": 1,
+      "productId": 10,
+      "id": 12
+    },
+    {
+      "name": "Makeup",
+      "price": "5000",
+      "color": "Black",
+      "category": "Beauty",
+      "description": "Good ",
+      "image": "https://plus.unsplash.com/premium_photo-1661726457110-c43a88d74567?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "quantity": 1,
+      "userId": 1,
+      "productId": 10,
+      "id": 13
+    }
+  ],
+  "cars": [
+    {
+      "Name": "Lamborghini Huracán",
+      "Type": "Sports",
+      "img": "https://cdn.pixabay.com/photo/2017/08/27/09/50/auto-2685492_1280.jpg",
+      "about": "A high-performance supercar known for its aggressive styling and a roaring V10 engine. Speed meets luxury in this Italian beast."
+    },
+    {
+      "Name": "Ferrari 488 Spider",
+      "Type": "Sports",
+      "img": "https://cdn.pixabay.com/photo/2018/04/11/09/15/auto-3309967_1280.jpg",
+      "about": "An elegant convertible supercar combining track-level performance with the thrill of open-top driving. Classic Ferrari power and precision."
+    },
+    {
+      "Name": "Nissan Skyline",
+      "Type": "old Money",
+      "img": "https://cdn.pixabay.com/photo/2018/07/18/17/27/nissan-3546822_1280.jpg",
+      "about": "A Japanese legend famous for its GT-R models. Loved by tuners and racers, it's iconic for speed and street racing heritage."
+    },
+    {
+      "Name": "ToyotaToyota Supra MK4",
+      "Type": "Sports",
+      "img": "https://cdn.pixabay.com/photo/2015/10/01/13/36/car-967011_1280.jpg",
+      "about": "A legendary sports car with powerful turbocharged engines and sleek design. A favorite in the JDM world and motorsports."
+    },
+    {
+      "Name": "Hyundai SUV (Tucson)",
+      "Type": "SUV",
+      "img": "https://cdn.pixabay.com/photo/2023/03/09/18/20/vehicle-7840524_1280.jpg",
+      "about": "Modern, family-friendly SUV with a comfortable ride, smart features, and efficient performance. Hyundai blends style and practicality."
+    },
+    {
+      "Name": "Tata Old Cars",
+      "Type": "Old",
+      "img": "https://cdn.pixabay.com/photo/2016/05/18/10/52/buick-1400243_1280.jpg",
+      "about": "Iconic Indian vehicles known for their rugged build and utility. A nostalgic reminder of early Indian road adventures."
+    },
+    {
+      "Name": "Tata Old Cars",
+      "Type": "Old",
+      "img": "https://cdn.pixabay.com/photo/2016/05/18/10/52/buick-1400243_1280.jpg",
+      "about": "Iconic Indian vehicles known for their rugged build and utility. A nostalgic reminder of early Indian road adventures."
+    },
+    {
+      "Name": "Tata Old Cars",
+      "Type": "Old",
+      "img": "https://cdn.pixabay.com/photo/2016/05/18/10/52/buick-1400243_1280.jpg",
+      "about": "Iconic Indian vehicles known for their rugged build and utility. A nostalgic reminder of early Indian road adventures."
+    }
+  ],
+  "users": [
+    {
+      "name": "anil",
+      "email": "anil@user.com",
+      "password": "anilpass",
+      "id": 1
+    },
+    {
+      "name": "peter",
+      "email": "peter@user.com",
+      "password": "peterpass",
+      "id": 2
+    },
+    {
+      "name": "kunal",
+      "email": "kunal@user.com",
+      "password": "kunalpass",
+      "id": 3
+    },
+    {
+      "name": "hulk",
+      "email": "hulk@user.com",
+      "password": "hulkpass",
+      "id": 4
+    },
+    {
+      "name": "vinay",
+      "email": "vinay@user.com",
+      "password": "vinaypass",
+      "id": 5
+    },
+    {
+      "name": "test",
+      "email": "test@user.com",
+      "password": "testpass",
+      "id": 6
+    }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "totalPrice": 399,
+      "userId": 1,
+      "id": 1
+    }
+  ]
+}
